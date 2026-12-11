@@ -9,5 +9,7 @@ Focused on ** Data & backend **
 - **Run tests:- pytest`
 - **Run SQL queries:**. queries.sql file
 - **Run Flutter UI:** connects to the api
+
+- flutter ui repo - https://github.com/DenzelTC/wiremit-ui_test
 ## do next
 double entry system to  track status transition in detail. fix ui /ux.. look for vulnerabilities than can manipulated to replace or edit database entries 
